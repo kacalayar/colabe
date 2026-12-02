@@ -1,13 +1,14 @@
 # Colab Uncensored / Abliterated LLM Launcher (Ollama + Hugging Face)
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/kacalayar/colabe/blob/main/colab_ollama_uncensored.ipynb)
+
 Notebook ini mempermudah Anda menjalankan berbagai model **Qwen** dan **DeepSeek-R1-Distill** versi *abliterated / uncensored* dari Hugging Face di **Google Colab Free (T4 16GB VRAM)** menggunakan **Ollama**, lengkap dengan **Gradio Chat UI** dan **OpenAI-Compatible API** via **Cloudflare Tunnel**.
 
 ## Cara Menggunakan
 
-1. Buka [Google Colab](https://colab.research.google.com/).
-2. Upload file [`colab_ollama_uncensored.ipynb`](./colab_ollama_uncensored.ipynb).
-3. Pastikan runtime menggunakan GPU: **Runtime → Change runtime type → T4 GPU**.
-4. Jalankan cell 1 sampai 6 secara berurutan.
+1. Klik tombol **Open In Colab** di atas (pastikan repo sudah di-push ke GitHub), atau buka [Google Colab](https://colab.research.google.com/) dan upload [`colab_ollama_uncensored.ipynb`](./colab_ollama_uncensored.ipynb).
+2. Pastikan runtime menggunakan GPU: **Runtime → Change runtime type → T4 GPU**.
+3. Jalankan cell 1 sampai 6 secara berurutan.
 
 ## Format Model Hugging Face (`hf.co/...`)
 
